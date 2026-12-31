@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مركز قلام للتجميل النسائي — Glam Beauty Center | بنغازي</title>
+<meta name="description" content="مركز قلام للتجميل النسائي، كوبري 204 فينيسيا، بنغازي. شعر، بشرة، مكياج، أظافر. الحجز عبر واتساب 0916777346">
+<style>
+:root{--wine:#47101f;--wine2:#5d1628;--paper:#faf1ec;--blush:#f3ddd4;--rose:#c7506b;--gold:#c9a15a;--ink:#2b141b;--mut:#7a5a62;--line:#e3c8bf}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.75;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(250,241,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:11px}.mark{width:44px;height:44px;border-radius:50% 50% 6px 6px;background:var(--wine);color:#f6dcc8;display:grid;place-items:center;font-size:22px;font-weight:800;border:1px solid var(--gold)}
+.logo b{font-size:19px;color:var(--wine);display:block;line-height:1.2}.logo span{font-size:11px;color:var(--mut);letter-spacing:2px;direction:ltr}
+nav.links{display:flex;gap:22px;font-size:14.5px;font-weight:600}nav.links a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--wine);color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;border:1px solid var(--wine);transition:.25s}
+.btn:hover{background:var(--rose);border-color:var(--rose);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--wine)}.btn.ghost:hover{background:var(--wine);color:#fff}
+.btn.rose{background:var(--rose);border-color:var(--rose)}
+/* hero */
+.hero{position:relative;padding:54px 0 0;background:radial-gradient(700px 420px at 12% 0%,#f6ded2,transparent 65%),var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+.kicker{color:var(--rose);font-weight:800;font-size:14px}
+h1{font-size:clamp(52px,9vw,104px);line-height:1.18;color:var(--wine);font-weight:900}
+h1 .thin{display:block;font-size:.42em;font-weight:700;color:var(--rose);margin-top:.12em}
+.lede{font-size:18px;color:#5b3a42;max-width:34em;margin:18px 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;border-top:1px solid var(--line);padding-top:18px}
+.facts div b{display:block;font-size:21px;color:var(--wine);line-height:1.3}.facts div span{font-size:13px;color:var(--mut)}
+.hero-img{position:relative}
+.arch{border-radius:999px 999px 18px 18px;overflow:hidden;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:10px}
+.arch img{width:100%;height:560px;object-fit:cover}
+.hero-card{position:absolute;bottom:26px;inset-inline-start:-26px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(71,16,31,.16);max-width:250px}
+.hero-card b{color:var(--wine)}.hero-card p{font-size:13px;color:var(--mut);line-height:1.6}
+.vert{position:absolute;top:8px;inset-inline-end:-6px;writing-mode:vertical-rl;letter-spacing:6px;font-size:12px;color:var(--rose);font-weight:700;direction:ltr}
+.marquee{margin-top:56px;background:var(--wine);color:#f3d9c9;overflow:hidden;padding:13px 0;font-weight:700;font-size:17px;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}
+.marquee i{color:var(--gold);font-style:normal;margin:0 14px}
+@keyframes mq{to{transform:translateX(50%)}}
+section{padding:78px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+h2{font-size:clamp(32px,5vw,52px);color:var(--wine);line-height:1.25;font-weight:900}
+.sec-head p{color:var(--mut);max-width:30em}
+/* services */
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--wine);padding:10px 22px;border-radius:999px;font-weight:700;transition:.2s}
+.tab.on{background:var(--wine);color:#fff;border-color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;text-align:start;width:100%;transition:.25s;position:relative}
+.card:hover{transform:translateY(-4px);border-color:var(--rose);box-shadow:0 16px 34px rgba(71,16,31,.12)}
+.card .cat{font-size:12.5px;color:var(--rose);font-weight:800}
+.card h3{font-size:19px;color:var(--wine);margin:4px 0 6px;line-height:1.45}
+.card p{font-size:14px;color:var(--mut);line-height:1.7;min-height:3.4em}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.price{font-weight:900;color:var(--wine);font-size:18px}.more{font-size:13px;color:var(--rose);font-weight:800}
+.note{margin-top:20px;font-size:13.5px;color:var(--mut);background:var(--blush);border-radius:12px;padding:12px 16px}
+/* gallery */
+.gal-sec{background:var(--wine);color:#f7e6da}
+.gal-sec h2{color:#fff}.gal-sec .sec-head p{color:#dcb8ae}
+.gal{display:flex;gap:16px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory}
+.gal figure{flex:0 0 300px;scroll-snap-align:start}
+.gal img{width:300px;height:380px;object-fit:cover;border-radius:160px 160px 16px 16px;border:1px solid rgba(201,161,90,.55)}
+.gal figcaption{padding:12px 6px;font-size:14px}.gal figcaption b{color:#fff;display:block}
+/* ritual */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{border-top:2px solid var(--gold);padding:20px 4px}
+.step b{font-size:15px;color:var(--rose)}.step h3{color:var(--wine);font-size:21px;margin:6px 0}.step p{color:var(--mut);font-size:14.5px}
+/* booking */
+.book{background:linear-gradient(160deg,var(--wine2),var(--wine));color:#f7e6da;border-radius:34px;padding:clamp(26px,5vw,54px);display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.book h2{color:#fff}.book p{color:#e2c0b4;margin-top:12px}
+.book .addr{margin-top:24px;border-top:1px solid rgba(255,255,255,.22);padding-top:18px;font-size:15px;line-height:2}
+form{display:grid;gap:12px}
+label{font-size:13.5px;font-weight:700;color:#f0d5c6}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:13px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit}
+select option{color:#2b141b}input::placeholder,textarea::placeholder{color:#cfa99d}
+input[type=date],input[type=time]{color-scheme:dark}
+footer{padding:44px 0 110px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sticky{position:fixed;bottom:14px;inset-inline:14px;z-index:60;display:none;gap:10px}
+.sticky a{flex:1;text-align:center;box-shadow:0 14px 30px rgba(71,16,31,.3)}
+/* modal */
+.overlay{position:fixed;inset:0;background:rgba(43,10,18,.62);z-index:80;display:none;place-items:end center;padding:0}
+.overlay.open{display:grid}
+.sheet{background:var(--paper);width:min(560px,100%);max-height:88vh;overflow:auto;border-radius:26px 26px 0 0;padding:30px 26px 34px;position:relative}
+.sheet h3{font-size:27px;color:var(--wine);line-height:1.4}
+.sheet .cat{color:var(--rose);font-weight:800;font-size:13px}
+.sheet p{color:#5b3a42;margin:12px 0}
+.sheet ul{padding-inline-start:20px;color:#5b3a42;font-size:14.5px;line-height:2}
+.sheet .row{display:flex;justify-content:space-between;align-items:center;margin:20px 0;border-block:1px dashed var(--line);padding:14px 0}
+.x{position:absolute;top:16px;inset-inline-end:16px;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:17px}
+@media(min-width:700px){.overlay{place-items:center;padding:20px}.sheet{border-radius:26px}}
+@media(max-width:860px){
+ nav.links{display:none}header .btn{display:none}.logo b{font-size:16px}.hero-grid{grid-template-columns:1fr}.arch img{height:430px}
+ .hero-card{inset-inline-start:14px}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}
+ .book{grid-template-columns:1fr}.sticky{display:flex}section{padding:56px 0}
+}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.card p{min-height:0}.facts{gap:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#top"><span class="mark">ق</span><span><b>مركز قلام للتجميل</b><span>GLAM BEAUTY CENTER</span></span></a>
+  <nav class="links"><a href="#services">الخدمات</a><a href="#gallery">المعرض</a><a href="#visit">زيارتك</a><a href="#book">الحجز</a></nav>
+  <a class="btn" href="https://wa.me/218916777346?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D9%86%D8%A8%D9%8A%20%D9%86%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D9%82%D9%84%D8%A7%D9%85" target="_blank" rel="noopener">احجزي واتساب</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <p class="kicker">مركز تجميل نسائي — فينيسيا، بنغازي</p>
+      <h1>قلام<span class="thin">جمالك، على طريقتك</span></h1>
+      <p class="lede">شعر وبشرة ومكياج وأظافر في مكان واحد عند كوبري 204 فينيسيا. اختاري خدمتك من القائمة، وابعتي طلبك واتساب — ونأكّد لك الموعد.</p>
+      <div class="hero-cta">
+        <a class="btn rose" href="#book">اطلبي موعدك</a>
+        <a class="btn ghost" href="#services">تصفّحي الخدمات</a>
+      </div>
+      <div class="facts">
+        <div><b>24</b><span>خدمة في القائمة</span></div>
+        <div><b>14K</b><span>متابِعة على فيسبوك</span></div>
+        <div><b dir="ltr">091 677 7346</b><span>حجز واستفسار واتساب</span></div>
+      </div>
+    </div>
+    <div class="hero-img">
+      <span class="vert">GLAM · BENGHAZI</span>
+      <div class="arch"><img src="assets/hero.jpg" alt="صورة توضيحية: وضع أحمر الشفاه أمام المرآة" fetchpriority="high"></div>
+      <div class="hero-card"><b>مناسبة قريبة؟</b><p>مكياج وتسريحة وأظافر في زيارة واحدة — اكتبي تاريخ المناسبة في طلب الحجز.</p></div>
+    </div>
+  </div>
+</div>
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+</div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><div><p class="kicker">قائمة الخدمات</p><h2>اختاري خدمتك</h2></div>
+  <p>اضغطي أي خدمة لعرض تفاصيلها، ثم أضيفيها لطلب الحجز. الأسعار المعروضة مؤقتة للعرض وتُحدَّث بأسعار المركز الرسمية.</p></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note">ملاحظة للعرض التجريبي: كل الأسعار ظاهرة «0 د.ل» مؤقتاً لحين اعتماد قائمة أسعار المركز، وقائمة الخدمات مقترحة من خدمات مراكز التجميل النسائية في بنغازي وتُؤكَّد مع إدارة المركز قبل النشر.</p>
+</div></section>
+
+<section class="gal-sec" id="gallery"><div class="wrap">
+  <div class="sec-head"><div><p class="kicker">لمحات</p><h2>أجواء قلام</h2></div>
+  <p>صور توضيحية لأجواء الخدمات، وتُستبدل بصور المركز وشغله الحقيقي عند الاعتماد.</p></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <div class="sec-head"><div><p class="kicker">زيارتك</p><h2>ثلاث خطوات، وخلاص</h2></div></div>
+  <div class="steps">
+    <div class="step"><b>الخطوة الأولى</b><h3>اختاري وابعتي</h3><p>حدّدي الخدمة واليوم والوقت اللي يناسبك من نموذج الحجز، وبيوصلك الطلب جاهز على واتساب المركز.</p></div>
+    <div class="step"><b>الخطوة الثانية</b><h3>نأكّد الموعد</h3><p>يرد عليك المركز بتأكيد الموعد وأي تفاصيل تحتاجينها قبل الزيارة، مثل التحضير للخدمة أو مدّتها.</p></div>
+    <div class="step"><b>الخطوة الثالثة</b><h3>تعالي ودلّعي نفسك</h3><p>العنوان: كوبري 204 فينيسيا، بنغازي. لو عندك مناسبة، اذكري تاريخها عشان نرتّب خدماتك في زيارة واحدة.</p></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="book">
+    <div>
+      <p class="kicker" style="color:#e8a7b8">الحجز</p>
+      <h2>موعدك يبدأ برسالة</h2>
+      <p>املئي البيانات واضغطي الإرسال — تنفتح محادثة واتساب مع المركز ورسالتك جاهزة، ما عليك إلا تضغطي إرسال.</p>
+      <div class="addr">
+        <div>📍 كوبري 204 فينيسيا، بنغازي</div>
+        <div>📱 واتساب: <a dir="ltr" href="https://wa.me/218916777346" target="_blank" rel="noopener">091 677 7346</a></div>
+        <div>🕐 مواعيد العمل تُؤكَّد مع المركز عند الحجز</div>
+      </div>
+    </div>
+    <form id="form">
+      <div><label for="name">اسمك</label><input id="name" placeholder="مثال: سارة" autocomplete="name"></div>
+      <div><label for="svc">الخدمة</label><select id="svc"></select></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div><label for="date">اليوم المفضّل</label><input id="date" type="date"></div>
+        <div><label for="time">الوقت المفضّل</label><input id="time" type="time"></div>
+      </div>
+      <div><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" rows="2" placeholder="مناسبة؟ لون معيّن؟ أي شيء تبينا نعرفه"></textarea></div>
+      <button class="btn rose" type="submit" style="justify-content:center;padding:15px">إرسال طلب الحجز واتساب</button>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><b style="color:var(--wine)">مركز قلام للتجميل النسائي</b><br>Glam Beauty Center — كوبري 204 فينيسيا، بنغازي</div>
+  <div>واتساب: <a dir="ltr" href="https://wa.me/218916777346" target="_blank" rel="noopener">091 677 7346</a><br>الصور توضيحية — تُستبدل بصور المركز عند الاعتماد</div>
+  <div>عرض تجريبي من واجهة WAJHA</div>
+</div></footer>
+
+<div class="sticky">
+  <a class="btn rose" href="#book">اطلبي موعدك</a>
+  <a class="btn" href="https://wa.me/218916777346" target="_blank" rel="noopener">واتساب مباشر</a>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet">
+    <button class="x" id="close" aria-label="إغلاق">✕</button>
+    <p class="cat" id="mCat"></p><h3 id="mTitle"></h3><p id="mDesc"></p>
+    <ul id="mList"></ul>
+    <div class="row"><span class="price">0 د.ل</span><span style="font-size:13px;color:var(--mut)">سعر مؤقت للعرض — يُحدَّث بسعر المركز</span></div>
+    <button class="btn rose" id="mBook" style="width:100%;justify-content:center;padding:15px">احجزي هذه الخدمة</button>
+  </div>
+</div>
+
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script>
+const WA="218916777346";
+const CATS=["الكل","شعر","بشرة","مكياج","أظافر"];
+const S=[
+["شعر","قصّ شعر وتشكيل","قصّة تناسب وجهك وطبيعة شعرك، مع تشكيل الأطراف وإنهاء بالسشوار.",["استشارة سريعة قبل القصّ","غسيل وتشكيل أطراف","إنهاء بالسشوار"]],
+["شعر","سشوار وتصفيف","تصفيف ناعم أو مموج يدوم، للمناسبات والطلعات اليومية.",["غسيل وتحضير الشعر","تصفيف حسب الطلب","تثبيت خفيف يدوم"]],
+["شعر","صبغة شعر كاملة","تلوين كامل بلون تختارينه، مع عناية بالشعر أثناء الصبغ.",["اختيار الدرجة مع المختصة","صبغ كامل","عناية وترطيب بعد الصبغ"]],
+["شعر","خصل وهايلايت","خصل مضيئة تبرز ملامحك وتجدّد لون شعرك دون تغيير كامل.",["توزيع خصل حسب الطلب","درجات طبيعية أو جريئة","تونر لتوحيد اللون"]],
+["شعر","بروتين ومعالجة شعر","معالجة لتنعيم الشعر وتقليل النفشة، وتُحدَّد المادة بعد فحص الشعر.",["فحص حالة الشعر أولاً","اختيار المادة المناسبة","إرشادات عناية بعد الجلسة"]],
+["شعر","كيراتين وترميم","جلسة ترميم للشعر التالف من الصبغ والحرارة، مع قصّ أطراف عند الحاجة.",["تقييم تلف الشعر","جلسة ترميم عميقة","قصّ أطراف اختياري"]],
+["شعر","تسريحة مناسبات","تسريحات سهرة وعروس: رفعات، تموجات، وتثبيت يدوم طول المناسبة.",["تجربة الشكل قبل المناسبة عند الطلب","تثبيت يدوم","تنسيق مع المكياج"]],
+["بشرة","تنظيف بشرة عميق","جلسة تنظيف تنقّي المسام وتعيد لبشرتك نضارتها وإشراقها.",["تنظيف وتقشير لطيف","إزالة الرؤوس السوداء","قناع مهدئ وترطيب"]],
+["بشرة","جلسة نضارة وترطيب","ترطيب مكثّف وإشراقة فورية قبل مناسبة أو بعد تعب.",["تنظيف سطحي","سيرومات مرطبة","تدليك خفيف للوجه"]],
+["بشرة","شمع وجه وحواجب","تنظيف الوجه بالشمع ورسم الحواجب بما يناسب ملامحك.",["شمع مناسب للبشرة الحساسة","رسم حواجب متناسق","تهدئة بعد الجلسة"]],
+["بشرة","حواجب: رسم وتشكيل","تشكيل الحواجب بالخيط أو الشمع مع تعبئة خفيفة عند الطلب.",["قياس تناسق الحاجبين","تشكيل دقيق","تعبئة مؤقتة اختيارية"]],
+["بشرة","إزالة شعر بالحلاوة","حلاوة للجسم أو مناطق محددة، بعناية ونظافة كاملة.",["مناطق حسب الطلب","عناية قبل وبعد الإزالة","نصائح لتأخير النمو"]],
+["بشرة","حمّام بخار وعناية جسم","جلسة استرخاء وعناية بالجسم تترك بشرتك ناعمة ومنتعشة.",["بخار وتنظيف","تقشير لطيف","ترطيب الجسم"]],
+["مكياج","مكياج سهرة","إطلالة كاملة للسهرات والمناسبات، بألوان تناسب بشرتك وفستانك.",["تحضير البشرة","مكياج عيون ووجه كامل","تثبيت يدوم طول السهرة"]],
+["مكياج","مكياج عروس","إطلالة عروس متكاملة تُنسَّق مع التسريحة، مع إمكانية تجربة قبل اليوم الكبير.",["استشارة قبل المناسبة","تجربة اختيارية","تنسيق مع التسريحة والأظافر"]],
+["مكياج","مكياج ناعم يومي","لمسة خفيفة تبرز جمالك الطبيعي للدوام والطلعات.",["بشرة موحّدة وخفيفة","ألوان هادئة","إنهاء طبيعي"]],
+["مكياج","تركيب رموش","رموش تبرز عينيك، بدرجات من الطبيعي إلى الدرامي.",["اختيار الكثافة والطول","تركيب دقيق","إرشادات إزالة وعناية"]],
+["مكياج","حناء عربية","نقش حناء عربي لليدين والقدمين، للمناسبات والأعراس.",["نقوش حسب الطلب","حناء طبيعية اللون","عناية لتثبيت اللون"]],
+["مكياج","باقة مناسبة كاملة","مكياج وتسريحة وأظافر في زيارة واحدة مرتّبة على وقت مناسبتك.",["جدولة واحدة لكل الخدمات","تنسيق الإطلالة كاملة","أولوية حجز للمناسبات"]],
+["أظافر","مانيكير","عناية كاملة بأظافر اليدين: تشكيل، تنظيف، وطلاء باللون اللي تختارينه.",["تشكيل وتنظيف الجلد الزائد","ترطيب اليدين","طلاء لون اختياري"]],
+["أظافر","بديكير","عناية بالقدمين تريحك وتتركها ناعمة، مع طلاء اختياري.",["نقع وتقشير","تنظيف وتشكيل الأظافر","ترطيب وتدليك خفيف"]],
+["أظافر","تركيب أظافر أكريليك","أظافر أكريليك بطول وشكل حسب طلبك، مع تصميم يناسب ذوقك.",["اختيار الطول والشكل","تصاميم وألوان متنوعة","موعد صيانة يُتفق عليه"]],
+["أظافر","طلاء جل وتصميم","طلاء جل يدوم ولمعة ثابتة، مع رسم أو زخرفة بسيطة.",["ألوان جل متعددة","رسم يدوي خفيف","إزالة آمنة عند التجديد"]],
+["أظافر","عناية وترميم أظافر","تقوية الأظافر الضعيفة والمتكسرة بعناية مركّزة.",["تقييم حالة الأظافر","جلسة تقوية وترطيب","خطة عناية منزلية"]]
+];
+const GALLERY=[
+["assets/makeup.jpg","مكياج","لمسة أخيرة قبل الطلعة"],
+["assets/nails.jpg","أظافر","تشكيل وعناية دقيقة"],
+["assets/henna.jpg","حناء","نقش للمناسبات والأعراس"],
+["assets/nails2.jpg","أكريليك وجل","ألوان وتصاميم حسب ذوقك"],
+["assets/hairwork.jpg","شعر","تصفيف وعناية بالشعر"]];
+const $=s=>document.querySelector(s);
+$("#mq").innerHTML=Array(2).fill(["شعر","بشرة","مكياج","أظافر","حناء","عروس"].map(w=>w+"<i>✦</i>").join("")).join("");
+let cur="الكل";
+$("#tabs").innerHTML=CATS.map(c=>`<button class="tab${c===cur?' on':''}" data-c="${c}" role="tab">${c}</button>`).join("");
+function render(){
+ $("#grid").innerHTML=S.map((s,i)=>({s,i})).filter(({s})=>cur==="الكل"||s[0]===cur).map(({s,i})=>
+ `<button class="card" data-i="${i}"><span class="cat">${s[0]}</span><h3>${s[1]}</h3><p>${s[2]}</p>
+  <span class="row"><span class="price">0 د.ل</span><span class="more">التفاصيل والحجز ←</span></span></button>`).join("");
+ document.querySelectorAll(".card").forEach(c=>c.onclick=()=>openModal(+c.dataset.i));
+}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{cur=t.dataset.c;
+ document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));render();});
+render();
+$("#gal").innerHTML=GALLERY.map(g=>`<figure><img src="${g[0]}" alt="صورة توضيحية: ${g[2]}" loading="lazy" decoding="async"><figcaption><b>${g[1]}</b>${g[2]} — صورة توضيحية</figcaption></figure>`).join("");
+$("#svc").innerHTML=S.map(s=>`<option>${s[1]} (${s[0]})</option>`).join("")+`<option>باقة / أكثر من خدمة</option><option>استفسار عام</option>`;
+let sel=null;
+function openModal(i){sel=S[i];$("#mCat").textContent=sel[0];$("#mTitle").textContent=sel[1];
+ $("#mDesc").textContent=sel[2];$("#mList").innerHTML=sel[3].map(x=>`<li>${x}</li>`).join("");
+ $("#overlay").classList.add("open");document.body.style.overflow="hidden";}
+function closeModal(){$("#overlay").classList.remove("open");document.body.style.overflow="";}
+$("#close").onclick=closeModal;
+$("#overlay").addEventListener("click",e=>{if(e.target.id==="overlay")closeModal();});
+addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
+$("#mBook").onclick=()=>{if(sel)$("#svc").value=`${sel[1]} (${sel[0]})`;closeModal();
+ document.querySelector("#book").scrollIntoView({behavior:"smooth"});};
+$("#form").addEventListener("submit",e=>{e.preventDefault();
+ const name=$("#name").value.trim(),svc=$("#svc").value,d=$("#date").value,t=$("#time").value,n=$("#notes").value.trim();
+ let msg=`مرحباً مركز قلام، نبي نحجز موعد.\nالخدمة: ${svc}`;
+ if(name)msg+=`\nالاسم: ${name}`;
+ if(d)msg+=`\nاليوم المفضّل: ${d}`;
+ if(t)msg+=`\nالوقت المفضّل: ${t}`;
+ if(n)msg+=`\nملاحظات: ${n}`;
+ open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank");});
+if(window.gsap&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+ gsap.registerPlugin(ScrollTrigger);
+ gsap.from(".hero-grid > div",{y:36,opacity:0,duration:.9,stagger:.15,ease:"power3.out"});
+ gsap.from(".arch img",{scale:1.12,duration:1.4,ease:"power2.out"});
+ document.querySelectorAll("section .sec-head, .step, .book").forEach(el=>{
+  gsap.from(el,{y:30,opacity:0,duration:.8,ease:"power2.out",
+   scrollTrigger:{trigger:el,start:"top 86%"}});});
+}
+</script>
+</body>
+</html>
